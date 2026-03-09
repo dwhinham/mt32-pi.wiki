@@ -24,13 +24,13 @@ Use this pinout if you'd like to build your own custom MiSTer interface.
 - __¶__ Optional, not currently used by mt32-pi.
 - __§__ This column is for connecting a DE-10 Nano directly to a Raspberry Pi. Refer to page 30 of the [DE-10 Nano User Manual] to locate the pin positions.
 
-[Black]: https://via.placeholder.com/64x16/000000/000000?text=+
-[Blue]: https://via.placeholder.com/24x16/0000ff/000000?text=+
-[Green]: https://via.placeholder.com/64x16/008000/000000?text=+
-[Orange]: https://via.placeholder.com/24x16/ffa500/000000?text=+
-[Purple]: https://via.placeholder.com/24x16/800080/000000?text=+
-[Red]: https://via.placeholder.com/64x16/ff0000/000000?text=+
-[White]: https://via.placeholder.com/64x16/ffffff/000000?text=+
-[Yellow]: https://via.placeholder.com/24x16/ffff00/000000?text=+
+[Black]: https://dummyimage.com/64x16/000000/000000?text=+
+[Blue]: https://dummyimage.com/24x16/0000ff/000000?text=+
+[Green]: https://dummyimage.com/64x16/008000/000000?text=+
+[Orange]: https://dummyimage.com/24x16/ffa500/000000?text=+
+[Purple]: https://dummyimage.com/24x16/800080/000000?text=+
+[Red]: https://dummyimage.com/64x16/ff0000/000000?text=+
+[White]: https://dummyimage.com/64x16/ffffff/000000?text=+
+[Yellow]: https://dummyimage.com/24x16/ffff00/000000?text=+
 
 [DE-10 Nano User Manual]: https://software.intel.com/content/www/us/en/develop/articles/de10-nano-development-board-user-manual.html
