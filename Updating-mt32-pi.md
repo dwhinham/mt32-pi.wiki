@@ -44,5 +44,9 @@ Read the [changelog] to see what's new since the old version. The changelog ofte
 5. Repeat step 4 for `config.txt` and `wpa_supplicant.cfg`. These two files will rarely change, but the changelog will say so if they do.
 6. Test mt32-pi. If something isn't working, check the config files for typos you may have introduced during your edits. If all else fails, either restore your backup and try again, or perform a clean installation of the latest version following the [quick-start guide in the main README](https://github.com/dwhinham/mt32-pi#-quick-start-guide).
 
+### Newer Raspberry Pi 3A+ board revisions require that certain files be manually replaced
+
+Some users have reported that newer board revisions (of the Raspberry Pi 3A+ in particular, though other types may be similarly affected) require the replacement of 4 files on the SDcard with later versions downloaded from the RPi foundation. [This thread](https://misterfpga.org/viewtopic.php?f=8&p=80873#p80873) at the MisterFPGA forums has all the details, but the gist is that existing mt32-pi builds are failing to boot and causing a 4-long, 7-short Activity LED error code on such Pi boards, which is fully resolved by manually updating the files.
+
 [Changelog]: https://github.com/dwhinham/mt32-pi/blob/main/CHANGELOG.md
 [scripts]: https://github.com/dwhinham/mt32-pi/tree/main/scripts
