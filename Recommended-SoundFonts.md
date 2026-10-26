@@ -28,7 +28,7 @@ There are some SoundFonts that attempt to recreate the sound of the Sound Canvas
 - [SC-55 by trevor0402](https://github.com/trevor0402/SC55Soundfont/releases) - (using the SC55 to Soundfont Converter Written by Kitrinx and NewRisingSun)
 - [SC-55 by EmperorGrieferus](https://www.youtube.com/watch?v=_J8-CgvC-As)
 - [SC-55 by Patch93](https://musical-artifacts.com/artifacts/1228)
-- ["Default Windows MIDI SoundFont"](https://musical-artifacts.com/artifacts/713) - Sound Canvas sounds converted from the Microsoft/Roland synthesizer included with Windows.
+- ["Default Windows MIDI SoundFont"](https://musical-artifacts.com/artifacts/10165) - Sound Canvas sounds converted from the Microsoft/Roland synthesizer included with Windows.
 
 ## E-mu Systems/Creative Labs and Ensoniq
 
